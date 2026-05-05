@@ -20,17 +20,17 @@
 
 /* Cores principais do projeto */
 :root {
-  --cor-principal: #5b21b6;
-  --cor-secundaria: #7c3aed;
-  --cor-destaque: #facc15;
-  --cor-fundo: #f7f3ff;
-  --cor-texto: #222222;
-  --cor-branca: #ffffff;
+  --cor-principal: #e91e81;   /* O magenta vibrante do vestido e do título */
+  --cor-secundaria: #5ab9ae;  /* O verde água/turquesa do céu e mar */
+  --cor-destaque: #f3916b;    /* O laranja pêssego da areia e detalhes do sol */
+  --cor-fundo: #fef3e7;       /* Um creme bem claro baseado no papel da nota */
+  --cor-texto: #353535;       /* Cinza muito escuro para leitura (evita o preto puro) */
+  --cor-branca: #ffffff;      /* Branco puro para contrastes e botões */
 }
 
 /* Configuração geral */
 body {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif, sans-serif;
   background-color: var(--cor-fundo);
   color: var(--cor-texto);
   line-height: 1.6;
